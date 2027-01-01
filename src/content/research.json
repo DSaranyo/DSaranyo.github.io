@@ -79,5 +79,16 @@
       "Statistics",
       "Physics"
     ]
+  },
+  {
+    "id": "res-prompt-injection",
+    "title": "A Security-Focused Study on Automated Threat Intelligence and Risks of Autonomous Agentic AI Frameworks",
+    "category": "Cybersecurity and Computer Science",
+    "status": "Completed",
+    "date": "2026",
+    "featured": true,
+    "isTemplate": false,
+    "researchQuestion": "Evaluating Prompt Injection on AI Models for Safety Testing",
+    "abstract": "Cybersecurity threats are increasing rapidly in both scale and sophistication. Threat intelligence plays a crucial role in identifying vulnerabilities, exploits, and emerging attack patterns. However, manual collection of threat intelligence from open platforms such as social media, security forums, and vulnerability databases is inefficient and error-prone, especially for students and early researchers. This paper presents a study on automated threat intelligence collection using open-source information while simultaneously assessing the security risks introduced by modern autonomous “agentic AI” frameworks. A detailed security analysis of an agentic framework commonly known as Open Claude (also referred to as Open Claw or Moltabot) is conducted to demonstrate how improper autonomy, lack of sandboxing, and uncontrolled third-party instruction execution can result in severe system compromise. The paper proposes a safer, restricted automation model and provides mitigation recommendations suitable for educational and research environments."
   }
 ]
