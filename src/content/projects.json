@@ -35,6 +35,12 @@
     "featured": true,
     "isTemplate": false,
     "summary": "An AI-assisted, sensor-based water-monitoring and environmental observation prototype with an interactive dashboard.",
+    "technologies": [
+      "LCD",
+      "AI",
+      "Neural Network",
+      "RK4"
+    ],
     "results": "Recognized for Project Innovation at CBSE Science Exhibition (India).",
     "image": "/uploads/Screenshot 2027-01-01 150151.png"
   }
