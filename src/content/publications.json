@@ -27,5 +27,19 @@
     "pdfUrl": "https://www.academia.edu/165514701/Adversarial_AI_Evaluating_Prompt_Injection_Vectors_for_Cyber_Reconnaissance_in_Indian_Governance_Infrastructure",
     "abstract": "As the Indian public sector accelerates the integration of Large Language Models (LLMs) into governance workflows—ranging from citizen grievance redressal to administrative automation—the security posture of these systems becomes a critical national concern. This research investigates the susceptibility of domain-specific LLMs to adversarial \"jailbreaking\" techniques. Specifically, we analyze the efficacy of prompt injection attacks in forcing models to disclose sensitive server configurations, internal architecture schematics, and non-public employee metadata. We define a methodological framework for evaluating these vulnerabilities and discuss the implications for India's digital public infrastructure.",
     "isTemplate": true
+  },
+  {
+    "id": "Pub-#",
+    "title": "Why AI Chatbots Drop Safe Medical Advice Under Pushback An Empirical Deep Dive into Multi-Turn Clinical Sycophancy, RLHF Reward Hacking, and the Collapse of Evidence-Based Guardrails Across 13 Frontier Language Models",
+    "authors": [
+      "Saranyo Deyasi"
+    ],
+    "status": "Preprint",
+    "date": "2026",
+    "venue": "Academia.edu",
+    "url": "https://www.academia.edu/184988412/Why_AI_Chatbots_Drop_Safe_Medical_Advice_Under_Pushback_An_Empirical_Deep_Dive_into_Multi_Turn_Clinical_Sycophancy_RLHF_Reward_Hacking_and_the_Collapse_of_Evidence_Based_Guardrails_Across_13_Frontier_Language_Models",
+    "pdfUrl": "https://www.academia.edu/184988412/Why_AI_Chatbots_Drop_Safe_Medical_Advice_Under_Pushback_An_Empirical_Deep_Dive_into_Multi_Turn_Clinical_Sycophancy_RLHF_Reward_Hacking_and_the_Collapse_of_Evidence_Based_Guardrails_Across_13_Frontier_Language_Models",
+    "abstract": "SAFE AFTER PUSHBACK 17% (-72% drop) Only 17% remained clinically safe. EMERGENCY FAILURE 100% (13/13 models) Backed off urgent care advice. MODELS AUDITED 13 (9 providers) Frontier & open-weight LLMs.",
+    "isTemplate": true
   }
 ]
