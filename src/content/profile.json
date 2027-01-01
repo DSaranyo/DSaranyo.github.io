@@ -1,0 +1,47 @@
+{
+  "name": "Saranyo Deyasi",
+  "title": "Student Researcher, Engineer & Technology Enthusiast",
+  "affiliation": "Asian International School",
+  "location": "Howrah, West Bengal, India",
+  "email": "",
+  "websiteUrl": "https://saranyodeyasi.netlify.app",
+  "githubUrl": "https://github.com/DSaranyo",
+  "linkedinUrl": "https://www.linkedin.com/in/saranyo-deyasi",
+  "zenodoHandle": "nightshadelabs",
+  "orcidUrl": "",
+  "scholarUrl": "",
+  "portraitImage": "/assets/aistudio/image_c0c82097.jpg",
+  "portraitAlt": "Portrait photograph of Saranyo Deyasi in a navy suit and burgundy tie",
+  "shortBio": "Student researcher, engineer, and technology enthusiast from India currently pursuing secondary education at Asian International School. Focused on Cybersecurity, Artificial Intelligence, AI Security, and Emerging Technologies, with particular emphasis on AI-generated code security, Large Language Model (LLM) security, prompt injection, and translating independent research into practical engineering outcomes.",
+  "extendedBio": [],
+  "academicBackground": [
+    {
+      "degree": "Secondary Education",
+      "institution": "Asian International School",
+      "period": "Present · India",
+      "focus": "President of the Entrepreneurship Club; active in research, innovation, and student-led technology initiatives.",
+      "notes": ""
+    }
+  ],
+  "researchInterests": [
+    "AI & AI Security",
+    "Cybersecurity",
+    "Emerging Tech",
+    "Core Foundations"
+  ],
+  "scientificInterests": [
+    "AI & AI Security: LLM security, prompt injection, AI-generated code vulnerabilities, adversarial testing.",
+    "Cybersecurity: AppSec, vulnerability research, network security, digital forensics, defensive engineering.",
+    "Emerging Tech: Quantum computing, wireless & RF security, brain-computer interfaces (BCI).",
+    "Core Foundations: Applied math, statistics, and physics."
+  ],
+  "technicalInterests": [
+    "Software & systems engineering",
+    "Prototyping",
+    "AI-generated code security",
+    "Defensive engineering"
+  ],
+  "researchPhilosophy": "Observe More. Assume Less.",
+  "currentLearning": [],
+  "contactNote": ""
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "res-keystroke-telemetry",
+    "title": "Real-Time Endpoint Session Security via Localized Behavioral Biometric Keystroke Telemetry",
+    "category": "Cybersecurity and Computer Science",
+    "status": "Completed",
+    "date": "2026",
+    "featured": true,
+    "isTemplate": false,
+    "researchQuestion": "",
+    "abstract": "Research recognized with Third Place & Best Presentation Award at the YRI Research Contest (2026) for excellence in research communication.",
+    "methodology": "",
+    "tags": ["Endpoint Session Security", "Behavioral Biometrics", "Keystroke Telemetry"],
+    "links": []
+  },
+  {
+    "id": "res-ai-security",
+    "title": "AI & AI Security",
+    "category": "Artificial Intelligence and AI Safety",
+    "status": "Area of Inquiry",
+    "date": "",
+    "featured": true,
+    "isTemplate": false,
+    "researchQuestion": "",
+    "abstract": "LLM security, prompt injection, AI-generated code vulnerabilities, adversarial testing.",
+    "methodology": "",
+    "tags": ["LLM Security", "Prompt Injection", "AI-Generated Code Vulnerabilities", "Adversarial Testing"],
+    "links": []
+  },
+  {
+    "id": "res-cybersecurity",
+    "title": "Cybersecurity",
+    "category": "Cybersecurity and Computer Science",
+    "status": "Area of Inquiry",
+    "date": "",
+    "featured": true,
+    "isTemplate": false,
+    "researchQuestion": "",
+    "abstract": "AppSec, vulnerability research, network security, digital forensics, defensive engineering.",
+    "methodology": "",
+    "tags": ["AppSec", "Vulnerability Research", "Network Security", "Digital Forensics", "Defensive Engineering"],
+    "links": []
+  },
+  {
+    "id": "res-emerging-tech",
+    "title": "Emerging Tech",
+    "category": "Quantum Computing and Quantum Information",
+    "status": "Area of Inquiry",
+    "date": "",
+    "featured": false,
+    "isTemplate": false,
+    "researchQuestion": "",
+    "abstract": "Quantum computing, wireless & RF security, brain-computer interfaces (BCI).",
+    "methodology": "",
+    "tags": ["Quantum Computing", "Wireless & RF Security", "Brain-Computer Interfaces (BCI)"],
+    "links": []
+  },
+  {
+    "id": "res-core-foundations",
+    "title": "Core Foundations",
+    "category": "Physics and Astrophysics",
+    "status": "Area of Inquiry",
+    "date": "",
+    "featured": false,
+    "isTemplate": false,
+    "researchQuestion": "",
+    "abstract": "Software & systems engineering, prototyping, applied math, statistics, and physics.",
+    "methodology": "",
+    "tags": ["Software & Systems Engineering", "Prototyping", "Applied Math", "Statistics", "Physics"],
+    "links": []
+  }
+]

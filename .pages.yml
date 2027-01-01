@@ -1,0 +1,611 @@
+media:
+  input: public/uploads
+  output: /uploads
+  categories: [image]
+
+content:
+  - name: profile
+    label: Profile & Bio
+    type: file
+    path: src/content/profile.json
+    format: json
+    fields:
+      - name: name
+        label: Full Name
+        type: string
+        required: true
+      - name: title
+        label: Title / Subtitle
+        type: string
+        required: true
+      - name: affiliation
+        label: Affiliation
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: email
+        label: Professional Email
+        type: string
+      - name: websiteUrl
+        label: Website URL
+        type: string
+      - name: githubUrl
+        label: GitHub URL
+        type: string
+      - name: linkedinUrl
+        label: LinkedIn URL
+        type: string
+      - name: zenodoHandle
+        label: Zenodo Handle / Community
+        type: string
+      - name: orcidUrl
+        label: ORCID URL
+        type: string
+      - name: scholarUrl
+        label: Google Scholar URL
+        type: string
+      - name: portraitImage
+        label: Portrait Image
+        type: image
+      - name: portraitAlt
+        label: Portrait Alt Text
+        type: string
+      - name: shortBio
+        label: Short Scientific Biography
+        type: text
+        required: true
+      - name: extendedBio
+        label: Extended Biography Paragraphs
+        type: text
+        list: true
+      - name: researchPhilosophy
+        label: Research Philosophy
+        type: text
+      - name: researchInterests
+        label: Research Interests (Home Overview)
+        type: string
+        list: true
+      - name: scientificInterests
+        label: Scientific Interests (About Page)
+        type: string
+        list: true
+      - name: technicalInterests
+        label: Technical Interests (About Page)
+        type: string
+        list: true
+      - name: academicBackground
+        label: Academic Background
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{degree} — {institution}"
+        fields:
+          - name: degree
+            label: Degree / Track
+            type: string
+            required: true
+          - name: institution
+            label: Institution
+            type: string
+            required: true
+          - name: period
+            label: Period
+            type: string
+          - name: focus
+            label: Focus Area
+            type: string
+          - name: notes
+            label: Notes
+            type: text
+      - name: currentLearning
+        label: Current Learning & Exploration
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{topic} ({status})"
+        fields:
+          - name: topic
+            label: Topic
+            type: string
+            required: true
+          - name: context
+            label: Source / Context
+            type: string
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - In Progress
+                - Planned
+                - Completed
+      - name: contactNote
+        label: Contact Section Note
+        type: text
+
+  - name: site
+    label: Site Settings
+    type: file
+    path: src/content/site.json
+    format: json
+    fields:
+      - name: siteTitle
+        label: Browser / SEO Site Title
+        type: string
+        required: true
+      - name: metaDescription
+        label: SEO Meta Description
+        type: text
+      - name: brandLabel
+        label: Header Wordmark
+        type: string
+        required: true
+      - name: siteUrl
+        label: Canonical Site URL
+        type: string
+      - name: copyrightHolder
+        label: Copyright Holder
+        type: string
+      - name: footerNote
+        label: Footer Note
+        type: string
+      - name: heroFigureCaption
+        label: Hero Figure Caption
+        type: string
+      - name: showTemplateNotice
+        label: Show Placeholder Notice Banner
+        type: boolean
+      - name: templateNoticeText
+        label: Placeholder Notice Text
+        type: text
+      - name: navigation
+        label: Primary Navigation
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label} ({hash})"
+        fields:
+          - name: id
+            label: Route ID
+            type: string
+            required: true
+          - name: label
+            label: Label
+            type: string
+            required: true
+          - name: hash
+            label: Hash URL
+            type: string
+            required: true
+      - name: secondaryNavigation
+        label: Secondary Navigation
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label} ({hash})"
+        fields:
+          - name: id
+            label: Route ID
+            type: string
+            required: true
+          - name: label
+            label: Label
+            type: string
+            required: true
+          - name: hash
+            label: Hash URL
+            type: string
+            required: true
+
+  - name: research
+    label: Research
+    type: file
+    path: src/content/research.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Unique ID
+        type: string
+        required: true
+      - name: title
+        label: Research Title
+        type: string
+        required: true
+      - name: category
+        label: Research Category
+        type: select
+        required: true
+        options:
+          values:
+            - Quantum Computing and Quantum Information
+            - Artificial Intelligence and AI Safety
+            - Cybersecurity and Computer Science
+            - Theoretical Computer Science
+            - Physics and Astrophysics
+      - name: status
+        label: Current Status
+        type: select
+        required: true
+        options:
+          values:
+            - Area of Inquiry
+            - Literature Review
+            - Exploratory Study
+            - Independent Research Draft
+            - Active Project
+            - Completed
+      - name: date
+        label: Date / Year
+        type: string
+      - name: featured
+        label: Feature on Home Page
+        type: boolean
+      - name: isTemplate
+        label: Is Template Placeholder
+        type: boolean
+      - name: researchQuestion
+        label: Research Question
+        type: text
+        required: true
+      - name: abstract
+        label: Abstract / Summary
+        type: text
+        required: true
+      - name: methodology
+        label: Methodology
+        type: text
+      - name: tags
+        label: Keywords / Tags
+        type: string
+        list: true
+      - name: links
+        label: Relevant Links
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Link Label
+            type: string
+            required: true
+          - name: url
+            label: URL
+            type: string
+            required: true
+
+  - name: publications
+    label: Publications
+    type: file
+    path: src/content/publications.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Unique ID
+        type: string
+        required: true
+      - name: title
+        label: Paper Title
+        type: string
+        required: true
+      - name: authors
+        label: Authors
+        type: string
+        list: true
+        required: true
+      - name: status
+        label: Publication Status
+        type: select
+        required: true
+        options:
+          values:
+            - Published
+            - Preprint
+            - Under Review
+            - Work in Progress
+      - name: date
+        label: Publication Date
+        type: string
+      - name: venue
+        label: Journal or Conference
+        type: string
+      - name: doi
+        label: DOI
+        type: string
+      - name: url
+        label: External Link
+        type: string
+      - name: pdfUrl
+        label: PDF Link
+        type: string
+      - name: abstract
+        label: Abstract
+        type: text
+        required: true
+      - name: bibtex
+        label: BibTeX Citation
+        type: code
+        options:
+          language: tex
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: isTemplate
+        label: Is Template Placeholder
+        type: boolean
+
+  - name: projects
+    label: Projects
+    type: file
+    path: src/content/projects.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Unique ID
+        type: string
+        required: true
+      - name: title
+        label: Project Title
+        type: string
+        required: true
+      - name: status
+        label: Project Status
+        type: select
+        options:
+          values:
+            - Concept
+            - Planned
+            - Prototype
+            - In Progress
+            - Completed
+            - Archived
+      - name: date
+        label: Date / Year
+        type: string
+      - name: featured
+        label: Feature on Home Page
+        type: boolean
+      - name: isTemplate
+        label: Is Template Placeholder
+        type: boolean
+      - name: summary
+        label: Short Summary
+        type: text
+        required: true
+      - name: problemStatement
+        label: Problem Statement
+        type: text
+      - name: technicalApproach
+        label: Technical Approach
+        type: text
+      - name: technologies
+        label: Technologies
+        type: string
+        list: true
+      - name: results
+        label: Results or Current Progress
+        type: text
+      - name: image
+        label: Project Image
+        type: image
+      - name: imageAlt
+        label: Image Alt Text
+        type: string
+      - name: githubUrl
+        label: GitHub Repository URL
+        type: string
+      - name: docsUrl
+        label: Documentation URL
+        type: string
+
+  - name: experience
+    label: Experience
+    type: file
+    path: src/content/experience.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Unique ID
+        type: string
+        required: true
+      - name: organization
+        label: Organization
+        type: string
+        required: true
+      - name: position
+        label: Position
+        type: string
+        required: true
+      - name: startDate
+        label: Start Date
+        type: string
+      - name: endDate
+        label: End Date
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: summary
+        label: Summary
+        type: text
+      - name: responsibilities
+        label: Responsibilities
+        type: string
+        list: true
+      - name: contributions
+        label: Contributions
+        type: string
+        list: true
+      - name: links
+        label: Relevant Links
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Label
+            type: string
+            required: true
+          - name: url
+            label: URL
+            type: string
+            required: true
+      - name: isTemplate
+        label: Is Template Placeholder
+        type: boolean
+
+  - name: awards
+    label: Awards & Achievements
+    type: file
+    path: src/content/awards.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Unique ID
+        type: string
+        required: true
+      - name: title
+        label: Award Title
+        type: string
+        required: true
+      - name: organization
+        label: Issuing Organization
+        type: string
+        required: true
+      - name: event
+        label: Competition or Event
+        type: string
+      - name: level
+        label: Recognition Level
+        type: string
+      - name: date
+        label: Date / Year
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: evidenceUrl
+        label: Evidence URL
+        type: string
+      - name: featured
+        label: Feature on Home Page
+        type: boolean
+      - name: isTemplate
+        label: Is Template Placeholder
+        type: boolean
+
+  - name: certifications
+    label: Certifications
+    type: file
+    path: src/content/certifications.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Unique ID
+        type: string
+        required: true
+      - name: name
+        label: Certification Name
+        type: string
+        required: true
+      - name: organization
+        label: Issuing Organization
+        type: string
+        required: true
+      - name: completionDate
+        label: Completion Date
+        type: string
+      - name: credentialId
+        label: Credential ID
+        type: string
+      - name: credentialUrl
+        label: Credential Link
+        type: string
+      - name: image
+        label: Certificate Image
+        type: image
+      - name: imageAlt
+        label: Certificate Alt Text
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: isTemplate
+        label: Is Template Placeholder
+        type: boolean
+
+  - name: notes
+    label: Notes & Learning
+    type: file
+    path: src/content/notes.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Unique ID
+        type: string
+        required: true
+      - name: title
+        label: Note Title
+        type: string
+        required: true
+      - name: noteType
+        label: Note Type
+        type: select
+        options:
+          values:
+            - Learning Note
+            - Concept Exploration
+            - Course Note
+            - Research Observation
+            - Technical Article
+      - name: domain
+        label: Scientific Domain
+        type: string
+      - name: date
+        label: Date
+        type: string
+      - name: readTime
+        label: Read Time
+        type: string
+      - name: summary
+        label: Summary
+        type: text
+      - name: content
+        label: Sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{heading}"
+        fields:
+          - name: heading
+            label: Section Heading
+            type: string
+            required: true
+          - name: body
+            label: Body Text
+            type: text
+            required: true
+      - name: references
+        label: References
+        type: string
+        list: true
+      - name: isTemplate
+        label: Is Template Placeholder
+        type: boolean

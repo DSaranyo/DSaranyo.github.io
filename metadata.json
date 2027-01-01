@@ -1,0 +1,6 @@
+{
+  "name": "Scientific Research Portfolio",
+  "description": "Academic and scientific research portfolio for an aspiring Research Scientist and Research Engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

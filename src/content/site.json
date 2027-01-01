@@ -1,0 +1,24 @@
+{
+  "siteTitle": "Saranyo Deyasi — Scientific Research Portfolio",
+  "metaDescription": "Student researcher, engineer, and technology enthusiast focused on Cybersecurity, AI Security, LLM security, prompt injection, and emerging technologies.",
+  "brandLabel": "Saranyo Deyasi",
+  "siteUrl": "https://saranyodeyasi.netlify.app",
+  "copyrightHolder": "Saranyo Deyasi",
+  "footerNote": "Observe More. Assume Less.",
+  "showTemplateNotice": false,
+  "templateNoticeText": "",
+  "heroFigureCaption": "Figure 1. Interactive schematic of phase interference, Bloch-vector projection, and bounded eigenmode oscillations.",
+  "navigation": [
+    { "id": "about", "label": "About", "hash": "#/about" },
+    { "id": "research", "label": "Research", "hash": "#/research" },
+    { "id": "publications", "label": "Publications", "hash": "#/publications" },
+    { "id": "projects", "label": "Projects", "hash": "#/projects" },
+    { "id": "notes", "label": "Notes", "hash": "#/notes" }
+  ],
+  "secondaryNavigation": [
+    { "id": "experience", "label": "Experience", "hash": "#/experience" },
+    { "id": "awards", "label": "Awards", "hash": "#/awards" },
+    { "id": "certifications", "label": "Certifications", "hash": "#/certifications" },
+    { "id": "contact", "label": "Contact", "hash": "#/contact" }
+  ]
+}

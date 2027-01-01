@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cert-isc2-cc",
+    "name": "Certified in Cybersecurity (CC)",
+    "organization": "ISC2",
+    "completionDate": "",
+    "credentialId": "",
+    "credentialUrl": "",
+    "image": "",
+    "imageAlt": "",
+    "description": "",
+    "isTemplate": false
+  },
+  {
+    "id": "cert-ec-council-cct",
+    "name": "Certified Cybersecurity Technician (CCT)",
+    "organization": "EC-Council",
+    "completionDate": "",
+    "credentialId": "",
+    "credentialUrl": "",
+    "image": "",
+    "imageAlt": "",
+    "description": "",
+    "isTemplate": false
+  },
+  {
+    "id": "cert-google-ai-k12",
+    "name": "AI for K12 Educators",
+    "organization": "Google",
+    "completionDate": "Aug 2026",
+    "credentialId": "",
+    "credentialUrl": "",
+    "image": "",
+    "imageAlt": "",
+    "description": "",
+    "isTemplate": false
+  },
+  {
+    "id": "cert-google-gemini-student",
+    "name": "Gemini Certified Student",
+    "organization": "Google",
+    "completionDate": "",
+    "credentialId": "",
+    "credentialUrl": "",
+    "image": "",
+    "imageAlt": "",
+    "description": "",
+    "isTemplate": false
+  },
+  {
+    "id": "cert-datheon-genai",
+    "name": "Python + Generative AI & LangChain Internship",
+    "organization": "Datheon",
+    "completionDate": "",
+    "credentialId": "",
+    "credentialUrl": "",
+    "image": "",
+    "imageAlt": "",
+    "description": "",
+    "isTemplate": false
+  },
+  {
+    "id": "cert-iit-madras-ent",
+    "name": "Certification in Entrepreneurship",
+    "organization": "IIT Madras",
+    "completionDate": "",
+    "credentialId": "",
+    "credentialUrl": "",
+    "image": "",
+    "imageAlt": "",
+    "description": "",
+    "isTemplate": false
+  }
+]
