@@ -2,52 +2,40 @@
   {
     "id": "proj-grameen-sathi",
     "title": "Grameen Sathi – Smart Rural Area Stick with Agri-Sight",
-    "summary": "An innovation focused on rural assistance and agricultural applications.",
-    "problemStatement": "",
-    "technicalApproach": "",
-    "technologies": [],
-    "results": "Selected among Top 200 Teams Nationally (Round 2) at vivo Ignite 2026.",
-    "image": "",
-    "imageAlt": "",
-    "githubUrl": "",
-    "docsUrl": "",
-    "status": "Recognized",
+    "status": "Completed",
     "date": "2026",
     "featured": true,
-    "isTemplate": false
+    "isTemplate": true,
+    "summary": "An innovation focused on rural assistance and agricultural applications.",
+    "technologies": [
+      "ESP32, Cloud, AI, Python, NodeJs, "
+    ],
+    "results": "Selected among Top 200 Teams Nationally (Round 2) at vivo Ignite 2026.",
+    "image": "/uploads/download.jpg"
   },
   {
     "id": "proj-medi-scan",
     "title": "Medi-Scan",
-    "summary": "An AI-powered healthcare application leveraging Google's Gemma models.",
-    "problemStatement": "",
-    "technicalApproach": "",
-    "technologies": ["Google Gemma"],
-    "results": "Third Place at Google Build with Gemma 4 Hackathon.",
-    "image": "",
-    "imageAlt": "",
-    "githubUrl": "",
-    "docsUrl": "",
-    "status": "Recognized",
-    "date": "",
+    "status": "Prototype",
     "featured": true,
-    "isTemplate": false
+    "isTemplate": false,
+    "summary": "An AI-powered healthcare application leveraging Google's Gemma models.",
+    "technologies": [
+      "Google Gemma",
+      "AI",
+      "NLP",
+      "Python"
+    ],
+    "results": "Third Place at Google Build with Gemma 4 Hackathon."
   },
   {
     "id": "proj-aquapredict",
     "title": "AquaPredict v2.6",
-    "summary": "An AI-assisted, sensor-based water-monitoring and environmental observation prototype with an interactive dashboard.",
-    "problemStatement": "",
-    "technicalApproach": "",
-    "technologies": [],
-    "results": "Recognized for Project Innovation at CBSE Science Exhibition (India).",
-    "image": "",
-    "imageAlt": "",
-    "githubUrl": "",
-    "docsUrl": "",
     "status": "Prototype",
-    "date": "",
     "featured": true,
-    "isTemplate": false
+    "isTemplate": false,
+    "summary": "An AI-assisted, sensor-based water-monitoring and environmental observation prototype with an interactive dashboard.",
+    "results": "Recognized for Project Innovation at CBSE Science Exhibition (India).",
+    "image": "/uploads/Screenshot 2027-01-01 150151.png"
   }
 ]
