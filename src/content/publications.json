@@ -13,5 +13,19 @@
     "pdfUrl": "https://www.academia.edu/165514638/A_Security_Focused_Study_on_Automated_Threat_Intelligence_and_Risks_of_Autonomous_Agentic_AI_Frameworks",
     "abstract": "Cybersecurity threats are increasing rapidly in both scale and sophistication. Threat intelligence plays a crucial role in identifying vulnerabilities, exploits, and emerging attack patterns. However, manual collection of threat intelligence from open platforms such as social media, security forums, and vulnerability databases is inefficient and error-prone, especially for students and early researchers. This paper presents a study on automated threat intelligence collection using open-source information while simultaneously assessing the security risks introduced by modern autonomous “agentic AI” frameworks. A detailed security analysis of an agentic framework commonly known as Open Claude (also referred to as Open Claw or Moltabot) is conducted to demonstrate how improper autonomy, lack of sandboxing, and uncontrolled third-party instruction execution can result in severe system compromise. The paper proposes a safer, restricted automation model and provides mitigation recommendations suitable for educational and research environments.",
     "isTemplate": true
+  },
+  {
+    "id": "Pub-2",
+    "title": "Adversarial AI Evaluating Prompt Injection Vectors for Cyber Reconnaissance in Indian Governance Infrastructure",
+    "authors": [
+      "Saranyo Deyasi"
+    ],
+    "status": "Preprint",
+    "date": "2026",
+    "venue": "Zenodo",
+    "url": "https://www.academia.edu/165514701/Adversarial_AI_Evaluating_Prompt_Injection_Vectors_for_Cyber_Reconnaissance_in_Indian_Governance_Infrastructure",
+    "pdfUrl": "https://www.academia.edu/165514701/Adversarial_AI_Evaluating_Prompt_Injection_Vectors_for_Cyber_Reconnaissance_in_Indian_Governance_Infrastructure",
+    "abstract": "As the Indian public sector accelerates the integration of Large Language Models (LLMs) into governance workflows—ranging from citizen grievance redressal to administrative automation—the security posture of these systems becomes a critical national concern. This research investigates the susceptibility of domain-specific LLMs to adversarial \"jailbreaking\" techniques. Specifically, we analyze the efficacy of prompt injection attacks in forcing models to disclose sensitive server configurations, internal architecture schematics, and non-public employee metadata. We define a methodological framework for evaluating these vulnerabilities and discuss the implications for India's digital public infrastructure.",
+    "isTemplate": true
   }
 ]
