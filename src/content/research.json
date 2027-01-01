@@ -90,5 +90,16 @@
     "isTemplate": true,
     "researchQuestion": "Evaluating Prompt Injection on AI Models for Safety Testing",
     "abstract": "Cybersecurity threats are increasing rapidly in both scale and sophistication. Threat intelligence plays a crucial role in identifying vulnerabilities, exploits, and emerging attack patterns. However, manual collection of threat intelligence from open platforms such as social media, security forums, and vulnerability databases is inefficient and error-prone, especially for students and early researchers. This paper presents a study on automated threat intelligence collection using open-source information while simultaneously assessing the security risks introduced by modern autonomous “agentic AI” frameworks. A detailed security analysis of an agentic framework commonly known as Open Claude (also referred to as Open Claw or Moltabot) is conducted to demonstrate how improper autonomy, lack of sandboxing, and uncontrolled third-party instruction execution can result in severe system compromise. The paper proposes a safer, restricted automation model and provides mitigation recommendations suitable for educational and research environments."
+  },
+  {
+    "id": "res-quantum-7",
+    "title": "Post-Quantum Readiness Gaps: A Comparative Framework for Hybrid Key Encapsulation (ML-KEM + Classical) Under Latency-Constrained Networks",
+    "category": "Quantum Computing and Quantum Information",
+    "status": "Completed",
+    "date": "2026",
+    "featured": true,
+    "isTemplate": true,
+    "researchQuestion": "Post-Quantum Readiness Gaps: A Comparative Framework for Hybrid Key Encapsulation (ML-KEM + Classical) Under Latency-Constrained Networks",
+    "abstract": "The transition from classical public-key cryptography to post-quantum cryptography (PQC) has shifted from theoretical research to urgent operational engineering following the finalization of NIST IR 8547 (Transition to Post-Quantum Cryptography Standards) in October 2026, which establishes a 2030 deprecation and 2035 disallowance timeline for vulnerable asymmetric primitives. While quantum-resistant algorithms standardized in FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA) mitigate the threat of Harvest Now, Decrypt Later (HNDL) adversaries, their deployment introduces substantial wire-level size inflation compared to classical elliptic-curve mechanisms. This paper presents a rigorous, defensive comparative framework evaluating hybrid key encapsulation—specifically X25519MLKEM768—under latency-constrained and middlebox-heavy networks. We analyze how ML-KEM-768's 1,184-byte public key and 1,088-byte ciphertext interact with standard 1,500-byte Ethernet Maximum Transmission Units (MTUs), TCP initial congestion windows, packet fragmentation, and legacy stateful inspection appliances. Methodological note: This work is an analytical framework and standards-based comparative assessment; it does not report live hardware TLS throughput or handshake latency benchmarks. Empirical liboqs benchmarking on constrained Raspberry Pi 5 hardware is planned as follow-on work. We conclude with an actionable five-domain blue-team readiness framework for prioritizing PQC migration.\n\n"
   }
 ]
